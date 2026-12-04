@@ -34,5 +34,7 @@
       "name": "hqclick",
       "url": "https:\/\/tinyurl.com\/HoiQuanClick"
     }
-  ]
+  ],
+  "favorite_channels":[],
+  "channel_history":[]
 }
