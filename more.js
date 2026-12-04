@@ -34,5 +34,5 @@
       "name": "hqclick",
       "url": "https:\/\/tinyurl.com\/HoiQuanClick"
     }
-  ],
+  ]
 }
