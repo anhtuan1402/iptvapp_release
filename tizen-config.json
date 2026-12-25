@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 2,
-  "accent": "#FF6600",
-  "primary": "#FF3300",
+  "revision": 3,
+  "accent": "#22D3EE",
+  "primary": "#3B82F6",
   "fastZapMs": 40,
   "prepareMs": 6500,
   "retryMs": 7500,
