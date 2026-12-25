@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "accent": "#22D3EE",
+  "primary": "#3B82F6",
+  "fastZapMs": 40,
+  "prepareMs": 6500,
+  "retryMs": 7500,
+  "stallMs": 8500
+}
